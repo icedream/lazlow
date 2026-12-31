@@ -1,6 +1,6 @@
 module github.com/icedream/lazlow
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/dustin/go-humanize v1.0.1
@@ -32,6 +32,6 @@ require (
 	golang.org/x/exp v0.0.0-20220722155223-a9213eeb770e // indirect
 	golang.org/x/exp/shiny v0.0.0-20220722155223-a9213eeb770e // indirect
 	golang.org/x/sys v0.5.0 // indirect
-	golang.org/x/text v0.13.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
